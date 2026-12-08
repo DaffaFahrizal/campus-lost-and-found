@@ -1,0 +1,14 @@
+-- =============================================================================
+-- Campus Lost & Found — Admin Bootstrap Seed
+-- =============================================================================
+-- 1. Create an administrator account in Supabase Dashboard -> Authentication -> Users
+--    (e.g., admin@campus.edu).
+-- 2. Run the following SQL in the Supabase SQL Editor, replacing the email if needed:
+--
+-- insert into public.admin_users (user_id, email, full_name, role)
+-- select id, email, 'Campus Lost & Found Admin', 'super_admin'
+-- from auth.users
+-- where email = 'admin@campus.edu'
+-- on conflict (user_id) do update
+-- set role = excluded.role,
+--     full_name = excluded.full_name;
