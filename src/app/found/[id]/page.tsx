@@ -39,15 +39,15 @@ export default async function FoundItemDetailPage({
     <div className="mx-auto max-w-4xl space-y-6">
       <Link
         href="/found"
-        className="inline-flex items-center gap-1.5 text-sm font-medium text-slate-600 hover:text-indigo-600"
+        className="inline-flex items-center gap-1.5 text-sm font-medium text-slate-600 hover:text-indigo-600 dark:text-slate-400 dark:hover:text-indigo-400"
       >
         <ArrowLeft className="h-4 w-4" />
         Back to Found Items
       </Link>
 
-      <div className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm">
+      <div className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900">
         {item.image_url && (
-          <div className="max-h-[420px] w-full overflow-hidden bg-slate-100">
+          <div className="max-h-[420px] w-full overflow-hidden bg-slate-100 dark:bg-slate-800">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={item.image_url}
@@ -65,11 +65,11 @@ export default async function FoundItemDetailPage({
                   Found Item
                 </span>
                 <StatusBadge status={item.status} />
-                <span className="font-mono text-xs text-slate-400">
+                <span className="font-mono text-xs text-slate-400 dark:text-slate-500">
                   {item.tracking_id}
                 </span>
               </div>
-              <h1 className="mt-2 text-2xl font-bold text-slate-900 sm:text-3xl">
+              <h1 className="mt-2 text-2xl font-bold text-slate-900 dark:text-slate-100 sm:text-3xl">
                 {item.item_name}
               </h1>
             </div>
@@ -88,31 +88,31 @@ export default async function FoundItemDetailPage({
             </div>
           </div>
 
-          <div className="grid gap-3 rounded-2xl border border-slate-200 bg-slate-50 p-4 text-sm sm:grid-cols-3">
-            <div className="flex items-center gap-2 text-slate-700">
-              <Tag className="h-4 w-4 text-emerald-600" />
+          <div className="grid gap-3 rounded-2xl border border-slate-200 bg-slate-50 p-4 text-sm dark:border-slate-800 dark:bg-slate-950 sm:grid-cols-3">
+            <div className="flex items-center gap-2 text-slate-700 dark:text-slate-200">
+              <Tag className="h-4 w-4 text-emerald-600 dark:text-emerald-400" />
               <span>{CATEGORY_LABELS[item.category]}</span>
             </div>
-            <div className="flex items-center gap-2 text-slate-700">
-              <MapPin className="h-4 w-4 text-emerald-600" />
+            <div className="flex items-center gap-2 text-slate-700 dark:text-slate-200">
+              <MapPin className="h-4 w-4 text-emerald-600 dark:text-emerald-400" />
               <span>{item.location}</span>
             </div>
-            <div className="flex items-center gap-2 text-slate-700">
-              <Calendar className="h-4 w-4 text-emerald-600" />
+            <div className="flex items-center gap-2 text-slate-700 dark:text-slate-200">
+              <Calendar className="h-4 w-4 text-emerald-600 dark:text-emerald-400" />
               <span>Found on {item.found_date}</span>
             </div>
           </div>
 
           <div>
-            <h2 className="text-sm font-semibold uppercase tracking-wide text-slate-500">
+            <h2 className="text-sm font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">
               Public Description
             </h2>
-            <p className="mt-2 whitespace-pre-line text-base leading-relaxed text-slate-700">
+            <p className="mt-2 whitespace-pre-line text-base leading-relaxed text-slate-700 dark:text-slate-300">
               {item.public_description}
             </p>
           </div>
 
-          <div className="flex flex-wrap items-center justify-between gap-4 border-t border-slate-100 pt-4 text-xs text-slate-500">
+          <div className="flex flex-wrap items-center justify-between gap-4 border-t border-slate-100 pt-4 text-xs text-slate-500 dark:border-slate-800 dark:text-slate-400">
             <span className="inline-flex items-center gap-1.5">
               <Clock className="h-3.5 w-3.5" />
               Published immediately at{" "}
